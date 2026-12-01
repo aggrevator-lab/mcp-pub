@@ -1,0 +1,2 @@
+# mcp-pub
+mcp test
